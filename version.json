@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.3.0",
-  "release_date": "29/11/2026",
-  "release_notes": "### 🚀 Điểm mới trong phiên bản 1.3.0 (Nhà phát hành: HDV App):\n- Bổ sung cột Tổng tiền phí và hiển thị chi tiết phí trên bản thể hiện HĐĐT.\n- Nâng cấp tải bảng bất đồng bộ kèm lớp phủ loading mượt mà, an toàn khi chuyển tab hoặc đổi công ty làm việc.\n- Nâng cấp Tab 'Tự động tải & Hẹn giờ' thành 2 sub-tab độc lập: Tải hóa đơn và Tải Tờ khai thuế & Giấy nộp tiền (Bỏ chặn tờ khai 05/QTT-TNCN).\n- Bổ sung tải PDF gốc cho một số NCC.",
-  "download_url": "https://github.com/GiaiphapkinhdoanhNTA/QUAN_LY_HOA_DON_UPDATES/releases/download/v1.3.0/Setup_QuanLyHoaDonDienTu_v1.3.0.exe",
-  "sha256": "600f24d96e9ee12e4c10e4aca586b5987b63226066bf251dd65d812c1fdbb7d4",
+  "latest_version": "1.3.1",
+  "release_date": "30/11/2026",
+  "release_notes": "### 🚀 Điểm mới trong phiên bản 1.3.1 (Bản cập nhật nóng - Nhà phát hành: HDV App):\n- Khắc phục triệt để lỗi SSL khi kết nối cổng Hóa đơn điện tử Tổng cục Thuế (`hoadondientu.gdt.gov.vn`). \n- Bổ sung cột Tổng tiền phí và hiển thị chi tiết phí trên bản thể hiện HĐĐT.\n- Nâng cấp tải bảng bất đồng bộ kèm lớp phủ loading mượt mà, an toàn khi chuyển tab hoặc đổi công ty làm việc.\n- Nâng cấp Tab 'Tự động tải & Hẹn giờ' thành 2 sub-tab độc lập: Tải hóa đơn và Tải Tờ khai thuế & Giấy nộp tiền (Bỏ chặn tờ khai 05/QTT-TNCN).\n- Bổ sung tải PDF gốc cho một số NCC.",
+  "download_url": "https://github.com/GiaiphapkinhdoanhNTA/QUAN_LY_HOA_DON_UPDATES/releases/download/v1.3.1/Setup_QuanLyHoaDonDienTu_v1.3.1.exe",
+  "sha256": "f67c5dad85e89f7354dad21cd158b3e8adf1f4c5e9556a542bc4871d42d5d4d2",
   "is_critical": false,
   "min_app_version": "1.0.0"
 }
