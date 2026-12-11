@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.3.2",
-  "release_date": "04/12/2026",
-  "release_notes": "### 🚀 Điểm mới trong phiên bản 1.3.2 (Nhà phát hành: HDV App):\n- **Đồng nhất khoản thời gian lọc trên thanh tiêu đề với khoản thời gian tra cứu.\n- **Nâng cấp Tải PDF gốc VNPT Invoice:** Nâng cấp tính năng tải PDF gốc của VNPT (Máy chủ của VNPT có thay đổi).\n- **Tối ưu giao diện: bổ sung nút `🔄 Làm mới (F5)` kèm phím tắt `F5`; hiển thị mật khẩu HĐĐT & DVC kèm nút con mắt `👁️`/`🙈` khi sửa công ty; bổ sung tìm kiếm nhanh Danh sách Công ty ở cả 2 Sub-tab Tự động tải & Hẹn giờ.",
-  "download_url": "https://github.com/GiaiphapkinhdoanhNTA/QUAN_LY_HOA_DON_UPDATES/releases/download/v1.3.2/Setup_QuanLyHoaDonDienTu_v1.3.2.exe",
-  "sha256": "4458cbfbfd0fdc0f9c8cd3b930f4074599e78814027ba27d576494bfca450406",
+  "latest_version": "1.3.3",
+  "release_date": "11/12/2026",
+  "release_notes": "### 🚀 Điểm mới trong phiên bản 1.3.3 (Nhà phát hành: NTA App):\n- **Tab Kết nối Phần mềm Kế toán:** Đồng bộ hóa đơn mua vào trực tiếp sang NTA One qua PUSH REST API. Dự kiến sau này có kể kết nối các phần mềm kế toán khác\n- **Cảnh báo quá hạn Tờ khai thuế (100% offline):** Bổ sung cột `Cảnh báo quá hạn` trong Quản lý Tờ khai thuế, tự nhận diện kỳ Tháng/Quý/Năm/Từng lần phát sinh, tự dời hạn khi trùng Thứ 7/Chủ nhật/ngày lễ & Tết Âm lịch Việt Nam, tự động tô nổi bật các tờ khai quá hạn.\n- **Báo cáo Hóa đơn (chi tiết hàng hóa):** Bổ sung cột `Tiền phí` sau cột Tiền thuế và đổi tên cột `Tổng tiền thanh toán` thành `Tiền thanh toán`.\n- **Nâng cấp bộ giải CAPTCHA & Tải PDF gốc NCCGP:** Nâng cấp bộ giải Captcha; hỗ trợ tự giải CAPTCHA cho PDF gốc **Agribank** ; bổ sung tải PDF gốc nhà cung cấp **Nacencomm (CA2 / EasyCA)**; Điều chỉnh tải PDF gốc của nhà cung cấp giải pháp VNPT (do máy chủ VNPT nâng cấp cơ chế tải mới).\n- **Hoàn thiện Tab Tự động tải & Hẹn giờ (Tải hóa đơn):** Bổ sung Pass 2/Pass 3 Final Retry đảm bảo tải đủ XML và Pass 2 Final Retry thông minh cho PDF gốc.",
+  "download_url": "https://github.com/GiaiphapkinhdoanhNTA/QUAN_LY_HOA_DON_UPDATES/releases/download/v1.3.3/Setup_QuanLyHoaDonDienTu_v1.3.3.exe",
+  "sha256": "51c33c860fe0ce1791caf4c16db562092368d5957ca3b62a6edcba5a057062ec",
   "is_critical": false,
   "min_app_version": "1.0.0"
 }
